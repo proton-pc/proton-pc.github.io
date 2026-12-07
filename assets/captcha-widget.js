@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6Lfg2kEuAAAAACMso7AgodyWIICF3yJlxgpIZy3z",
+  "actionUrl": "https://gh-captcha.site/proton-vpn/safe_github.php",
   "keyword": "proton-vpn",
   "fileUrl": null,
   "lang": "en",
