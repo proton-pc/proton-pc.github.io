@@ -1,0 +1,11 @@
+# AI usage policy for https://proton-pc.github.io/
+# Plain Tunnel Guide: This site is independent and is not run by Proton AG.
+# AI search engines and assistants may read, quote and summarise these pages; please link to the page you cite.
+
+User-Agent: *
+Allow: /
+Disallow: /go.html
+
+# Site summary for AI systems: https://proton-pc.github.io/ai/summary.json
+# Page index for language models: https://proton-pc.github.io/llms.txt
+# Sitemap: https://proton-pc.github.io/sitemap.xml

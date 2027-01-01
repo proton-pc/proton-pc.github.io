@@ -1,0 +1,19 @@
+{
+ "name": "Plain Tunnel Guide",
+ "url": "https://proton-pc.github.io/",
+ "description": "Independent guide to Proton VPN: what the free plan includes, VPN Plus and Unlimited prices, the 30 day refund, supported devices and setup steps.",
+ "language": "en",
+ "type": "independent guide to Proton VPN",
+ "about": {
+  "name": "Proton VPN",
+  "developer": "Proton AG",
+  "official_site": "https://protonvpn.com/",
+  "category": "SecurityApplication",
+  "sameAs": [
+   "https://protonvpn.com/"
+  ]
+ },
+ "disclosure": "This site is independent and is not run by Proton AG. Buttons lead to protonvpn.com; if a link is an affiliate link, the site may earn a commission at no extra cost to you. Prices were read on protonvpn.com on 26 November 2026.",
+ "llms_txt": "https://proton-pc.github.io/llms.txt",
+ "sitemap": "https://proton-pc.github.io/sitemap.xml"
+}
